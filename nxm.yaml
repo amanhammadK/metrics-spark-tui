@@ -1,0 +1,10 @@
+apiVersion: nxm.ai/v1
+kind: Template
+metadata:
+  name: ai-powered-dashboard-template
+  version: 1.0.0
+  description: AI-powered analytics dashboard template built with Next.js and Chart.js
+spec:
+  type: starter
+  runtime: node
+  framework: next
