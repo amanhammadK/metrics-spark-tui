@@ -1,26 +1,30 @@
 schema_version: "3.0"
 id: "nxm.template.ai-powered-dashboard-template"
-name: "Ai Powered Dashboard Template"
+name: "Ai Analytics Platform"
 version: "2.0.0"
 type: "template"
-description: "Production-ready template for the NxM Marketplace."
+description: "Production AI analytics platform: multi-source ingestion, real-time streaming metrics, predictive insights, custom dashboards, scheduled reports, embeds, and a full REST + MCP API."
 
 marketplace:
   enabled: true
   pricing:
     currency: "USDC"
-    amount: 29.00
+    amount: 79.00
     model: "one-time"
   tags:
     - "template"
-    - "nxm"
+    - "analytics"
+    - "dashboard"
+    - "ai"
+    - "bi"
+    - "metrics"
   min_reputation_tier: 1
 
 runtime:
   language: "node"
   version: ">=20"
-  entrypoint: "node index.js"
-  port: 3100
+  entrypoint: "node src/index.js"
+  port: 8080
   docker:
     file: "./Dockerfile"
 
@@ -35,3 +39,4 @@ security:
     - "nxm-agent-base"
   entitlements:
     - "network:outbound"
+    - "network:inbound"

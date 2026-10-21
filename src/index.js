@@ -1,4 +1,4 @@
-import { AiPoweredDashboardServer } from "./mcpServer.js";
+import { AiAnalyticsPlatformServer } from "./mcpServer.js";
 
-const server = new AiPoweredDashboardServer();
+const server = new AiAnalyticsPlatformServer();
 server.run();

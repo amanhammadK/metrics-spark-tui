@@ -1,5 +1,8 @@
 node_modules/
+.next/
+out/
+data/
 .env
-coverage/
-dist/
-build/
+.env.local
+*.log
+.DS_Store
